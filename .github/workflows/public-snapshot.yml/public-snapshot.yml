@@ -1,0 +1,11 @@
+name: public-snapshot
+on:
+  schedule: [{cron: "23 13 * * *"}]
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 public_task.py gpu; python3 public_task.py treasury
