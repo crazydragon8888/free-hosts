@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: backup-public-status
-    env: python
-    plan: free
-    buildCommand: "true"
-    startCommand: "python3 -m http.server $PORT"
