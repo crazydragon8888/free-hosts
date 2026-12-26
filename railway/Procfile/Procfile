@@ -1,0 +1,1 @@
+web: python3 -c "import time,subprocess,os; [subprocess.run(['python3','public_task.py','crypto']) or time.sleep(3600) for _ in iter(int,1)]"
